@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "387475196176",
+    "project_id": "t-commerce-19f1a",
+    "storage_bucket": "t-commerce-19f1a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:387475196176:android:be5ae1e4f1792963ba7d95",
+        "android_client_info": {
+          "package_name": "com.example.t_commerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVelaWUi09IK8bsjakTU0bbUwf28bUt5w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
